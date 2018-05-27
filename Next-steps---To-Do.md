@@ -1,4 +1,4 @@
-# Next steps
+# Next steps
 
 Code hardening (and clean up)
 Integrate new devices and its commands
