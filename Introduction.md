@@ -8,7 +8,7 @@ Heating can be controlled in zones based on space usage and room temperature, an
 
 The system must have an intuitive interface that enables the user to combine devices. Using machine learning algorithm, the system can recognize patterns and propose to the user actions (turn off lights, insert alarm) based on behavior and user feedback (registered actions of the user).
 
-This is the reason I developed this framework. Its aim is to be an open source and open standard platform providing a centralized control of devices. Both the development of hardware (devices) and front end (app, learning and prediction engine, html template for specific devices) must be community driven. Anyone developing a part will draw benefit of the whole platform, encouraging every contributor to leverage on the efforts of others. For example, a device manufacturer will be advantaged by the fact someone will use the device and integrate it is ways he did not think of.
+This is the reason I developed this framework. Its aim is to be an open source and open standard platform providing a centralized control of devices. Both the development of hardware (devices) and front end (app, learning and prediction engine, html template for specific devices) must be community driven. Anyone developing a part will draw benefit of the whole platform, encouraging every contributor to leverage on the efforts of others. For example, a device manufacturer will be advantaged by the fact someone will use the device and integrate it in ways he did not think of.
 
 Personally, I love the Arduino platform and I will use it for the MCU part of the architecture. But I strongly encourage (and will actively support) anyone who’d like to include other MCU platforms (such as esp8266). I am planning to do so myself, but not in the very near future.
 
@@ -19,7 +19,7 @@ I started this project with a plants watering system… But I will extend it on 
 -	Various sensors – proximity, temperature, humidity, motion, photoresistors, …
 -	Alarm system
 -	Gardening watering systems
--	Wherever my imagination takes me
+-	Wherever imagination or feedbacks takes me
 
 # Plug and Play?
 The architecture has been set up to enable registered devices to be moved and controlled from different controlling units without losing their configuration information or status. However, including and setting up a new device can be cumbersome, as all MCU connected pins and what they will be controlling needs to be known to the central unit.
