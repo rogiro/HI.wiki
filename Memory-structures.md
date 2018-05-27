@@ -5,7 +5,7 @@ The EEPROM memory is used to keep the registration ID of the MCU so it can re-re
 The rest of the EEPROM memory is used to define the MCU type and connections. This allows a new MCU to announce its devices to the CCU.
 
 The EEPROM is organized the following way:
-![](https://github.com/rogiro/HI/img/arduino_eeprom_v01.png)
+![](https://github.com/rogiro/HI/blob/master/img/arduino_eeprom_v01.png)
  
 
 -	First 6 bytes – REGISTRATION_ID (all 255 or 0 for unregistered device).
@@ -30,7 +30,7 @@ Each CCU process will attach the following shared memory pages into its own addr
 -	Control page
 -	Device pages (nr of pages variable based on size of loaded devices)
 
- 
+![](https://github.com/rogiro/HI/blob/master/img/shared_memory_v01.png)
 
 
 
