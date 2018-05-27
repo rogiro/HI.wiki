@@ -5,7 +5,7 @@ The EEPROM memory is used to keep the registration ID of the MCU so it can re-re
 The rest of the EEPROM memory is used to define the MCU type and connections. This allows a new MCU to announce its devices to the CCU.
 
 The EEPROM is organized the following way:
-
+![](HI/img/arduino_eeprom_v01.png)
  
 
 -	First 6 bytes – REGISTRATION_ID (all 255 or 0 for unregistered device).
