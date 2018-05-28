@@ -6,4 +6,8 @@
 
 [Memory configuration](https://github.com/rogiro/HI/wiki/Memory-configuration)
 
+[Data model](https://github.com/rogiro/HI/wiki/Datamodel)
+
+[Status & next steps](https://github.com/rogiro/HI/wiki/Status-&-Next-steps)
+
 [Contribute](https://github.com/rogiro/HI/wiki/Conrtibute)
