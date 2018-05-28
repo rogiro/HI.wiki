@@ -29,8 +29,8 @@ The experience must get as close as possible to this: You have one or more insta
 
 # Terms explained
 -	MCU – Micro Controller Unit – the actual microcontroller with any software running on it
--	DCU – Device Control Unit – microcontroller driver running on a cpu based system (arm/x386)
--	spDCU – Specific Purpose DCU. Custom DCU implementing the controls of a proprietary device
+-	DCU – Device Control Unit – microcontroller driver running on a arm/x386
+-	spDCU – Specific Purpose DCU. Custom DCU controlling a proprietary device
 -	CCU – Central Control Unit which is composed of
 	-	CCU RU – Registration Unit
 	-	CCU QH – Queue Handler
