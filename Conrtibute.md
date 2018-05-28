@@ -1,4 +1,3 @@
-# Contribute
 
 I am looking for contribution from the community. Of course, code contribution is highly appreciated, but there are many other ways you can help.
 
