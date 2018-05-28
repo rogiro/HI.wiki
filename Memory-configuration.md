@@ -1,7 +1,7 @@
 # MCU
 ## EEPROM definition
 The EEPROM memory is used to keep the registration ID of the MCU so it can re-register after power-on and remain known to the CCU.
-The rest of the EEPROM memory is used to define the MCU type and connections. This allows a new MCU to announce its devices to the CCU.
+The rest of the EEPROM memory is used to define the MCU type and connections. This allows a new MCU to automatically announce its devices to the CCU.
 
 The EEPROM is organized the following way:
 ![](https://github.com/rogiro/HI/blob/master/img/arduino_eeprom_v01.png)
