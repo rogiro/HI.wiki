@@ -10,6 +10,7 @@ This is the reason I developed this framework. Its aim is to be an open source a
 
 Personally, I love the Arduino platform and I will use it for the MCU part of the architecture. But I strongly encourage (and will actively support) anyone who’d like to include other MCU platforms (such as esp8266). I am planning to do so myself, but not in the very near future.
 
+# What devices are in scope?
 What devices should you think about?
 I started this project with a plants watering system… But I will extend it on short notice to:
 -	Lights
