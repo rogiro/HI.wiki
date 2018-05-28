@@ -1,6 +1,6 @@
 [Introduction](https://github.com/rogiro/HI/wiki/Introduction)
 
-[General Architecture](https://github.com/rogiro/HI/wiki/Architectural-overview)
+[Architectural Overview](https://github.com/rogiro/HI/wiki/Architectural-overview)
 
 [Communication flows](https://github.com/rogiro/HI/wiki/Communication-Flows)
 
