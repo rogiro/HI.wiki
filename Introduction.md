@@ -1,10 +1,10 @@
 # What is this?
 There is a lot of fuss going on about IoT. Devices are ever more present in our day to day life, and all devices come with their proprietary connectivity and apps… But I’d like to have a central control over all devices in and around the house.
 
-I’d like to have more control and develop an integrated approach. This way, a smartphone app can detect that I’m driving home and open the garage door when I arrive in front of it. It can disable the alarm and delay the gardening watering to make me enter with dry trousers. It can set heating and lights based on temperature and light conditions.
+To have more control we nee an integrated approach. This way, a smartphone app can detect that I’m driving home and open the garage door when I arrive in front of it. It can disable the alarm and delay the gardening watering to make me enter with dry trousers. It can set heating and lights based on temperature and light conditions.
 Heating can be controlled in zones based on space usage and room temperature, and the watering system can be diminished or disabled based on external temperature, humidity and rain (except for example for the zone on the porch). If the watering system triggers the alarm, the alarm sensors can be selectively turned off based on the active watering zone.
 
-The system must have an intuitive interface that enables the user to combine devices. Using machine learning algorithm, the system can recognize patterns and propose to the user actions (turn off lights, insert alarm) based on behavior and user feedback (registered actions of the user).
+The system should offer the possibility to an developer to create a custom control application. The framework will enable him to combine devices. Using machine learning algorithm, the system can recognise patterns and propose to the user actions (turn off lights, insert alarm) based on behavior and user feedback (registered actions of the user).
 
 This is the reason I developed this framework. Its aim is to be an open source and open standard platform providing a centralized control of devices. Both the development of hardware (devices) and front end (app, learning and prediction engine, html template for specific devices) must be community driven. Anyone developing a part will draw benefit of the whole platform, encouraging every contributor to leverage on the efforts of others. For example, a device manufacturer will be advantaged by the fact someone will use the device and integrate it in ways he did not think of.
 
