@@ -2,4 +2,8 @@
 
 [General Architecture](https://github.com/rogiro/HI/wiki/Architectural-overview)
 
-Memory configuration
+[Communication flows](https://github.com/rogiro/HI/wiki/Communication-Flows)
+
+[Memory configuration](https://github.com/rogiro/HI/wiki/Memory-configuration)
+
+[Contribute](https://github.com/rogiro/HI/wiki/Conrtibute)
