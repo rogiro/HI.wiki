@@ -1,6 +1,4 @@
-# Introduction
-
-What is this?
+# What is this?
 There is a lot of fuss going on about IoT. Devices are ever more present in our day to day life, and all devices come with their proprietary connectivity and apps… But I’d like to have a central control over all devices in and around the house.
 
 I’d like to have more control and develop an integrated approach. This way, a smartphone app can detect that I’m driving home and open the garage door when I arrive in front of it. It can disable the alarm and delay the gardening watering to make me enter with dry trousers. It can set heating and lights based on temperature and light conditions.
