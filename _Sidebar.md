@@ -2,7 +2,9 @@
 
 [Architectural Overview](https://github.com/rogiro/HI/wiki/Architectural-overview)
 
-[Program flows](https://github.com/rogiro/HI/wiki/Communication-Flows)
+[Program flows](https://github.com/rogiro/HI/wiki/Program-Flows)
+
+[Communication](https://github.com/rogiro/HI/wiki/Communication)
 
 [Memory configuration](https://github.com/rogiro/HI/wiki/Memory-configuration)
 
