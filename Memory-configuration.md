@@ -14,7 +14,7 @@ The EEPROM is organized the following way:
 
 The device configuration contains the device type, length and configuration parameters. The length of the parameter section is fixed for each device type so it can be mapped to the device parameters of the CCU (further specified in the supported device type section).
 
-### Device array
+## Device array
 During MCU registration, the device information is stored in an array. 
 Device id (byte)
 Device type (byte)
