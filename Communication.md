@@ -13,7 +13,7 @@ Due to the limited memory of the MCU (Arduino), flow control and message size is
 
 | Start Char | Message Type | Parameter length | Parameters bytes | CRC checksum | End Char |
 | ---------- | ------------ | ---------------- | ---------------- | ------------ | -------- |
-| x32        | 1 byte       | 1 byte (>=0)     | x bytes (>=0)    | CRC          |   $x0a   |
+| x32        | 1 byte       | 1 byte (>=0)     | x bytes (>=0)    | CRC          |    x0a   |
 
 
 ## CCU Backend
