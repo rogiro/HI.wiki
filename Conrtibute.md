@@ -12,9 +12,9 @@ If you are a hardware producer and would like to use this system as interface to
 Building user interfaces is not the primary aim of this project. I will provide a barebone interface to demonstrate the capabilities, but anyone who wishes to create a personalized front end (app, web or other) can leverage of the systems capabilities. An app can leverage on the historical data to look for patterns and tweak the user experience by proposing or automatizing expected user requests.
 
 On the core coding part, I am sure there are many improvements than can be made. If you have experience in this field, there are a number of areas where you can help:
-•	Hardening the source code, providing better value checking and error handling
-•	adding features or devices
-•	integrating it into a Content Management System
-•	building user permissions, authentication and authorization
-•	reporting and graphs
-•	pattern searching and Machine Learning to anticipate user requests and optimize usage
+-	Hardening the source code, providing better value checking and error handling
+-	adding features or devices
+-	integrating it into a Content Management System
+-	building user permissions, authentication and authorization
+-	reporting and graphs
+-	pattern searching and Machine Learning to anticipate user requests and optimize usage
