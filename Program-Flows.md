@@ -8,7 +8,7 @@ DCU registration process. The DCU announces its existence to the CCU-RU and gets
 
 Registering a MCU. The MCU is known to the system and the CCU will setup the Device List and initialise all devices connected to the MCU.
 
-![](https://github.com/rogiro/HI/blob/master/img/Flow_reg_mcu_v01.png)
+![](https://github.com/rogiro/HI/blob/master/img/Flow_reg_mcu_v02.png)
 
 ## MCU Registration (new MCU of published model)
 
