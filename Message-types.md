@@ -50,4 +50,5 @@
 | Overflow         |  5    |
 | Unexpected input |  6    |
 | Invalid Message  |  7    |
+| Timeout          |  8    |
 
