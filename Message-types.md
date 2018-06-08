@@ -1,14 +1,16 @@
-Generic messages
+## Message types
+
+### Generic messages
 
 | Message | Code  |
 | --------| :---: |
 | OK      |  4    |
 | NOK     |  5    |
-| READY   |  6    |
+| Ready   |  6    |
 | Error   |  9    |
 
 
-SAMP specific messages
+### SAMP specific messages
 
 | Message      | Code  |
 | -------------| :---: |
@@ -23,19 +25,29 @@ SAMP specific messages
 | KEEP ALIVE   |  109  |
 
 
-Registration Unit messages
+### Registration Unit messages
 
 | Message      | Code  |
 | -------------| :---: |
-| Register DCU |  31   |
-| Set DCU      |  32   |
+| Register DCU |  91   |
+| Set DCU      |  92   |
 | Shtudown     |  99   |
 
 
-CCU messages
+### CCU messages
 
 | Message        | Code  |
 | ---------------| :---: |
-| Register MCU   |  51   |
-| DEVICE DETAILS |  52   |
+| Register MCU   |  21   |
+| Device Details |  22   |
+
+
+## Error subtypes
+
+| Type             | Code  |
+| -----------------| :---: |
+| CRC Error        |  4    |
+| Overflow         |  5    |
+| Unexpected input |  6    |
+| Invalid Message  |  7    |
 
